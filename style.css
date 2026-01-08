@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;    
+    padding: 15px 40px; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 1; 
+}
+
+.section {
+    padding: 70px 40px;
+}
+
+#home {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+    text-align: center;
+}
+
+span {
+    color: yellow;
+}
+
+button, .btn {
+    padding: 10px 20px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.skills span {
+    display: inline-block;
+    background: #05abed4c;
+    padding: 10px;
+    margin: 5px;
+}
+
+.project-card {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.home {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+}
+
+.home-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.home-text {
+    max-width: 60%;
+}
+
+.home-text h1 {
+    font-size: 48px;
+    color: white;
+}
+
+.home-text p {
+    font-size: 18px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.home-image {
+    max-width: 35%;
+    text-align: right;
+}
+
+.profile-pic {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact-icons {
+    margin-top: 20px;
+}
+
+.contact-icons a {
+    margin: 0 15px;
+    font-size: 32px;
+    color: #07a4f3;
+    text-decoration: none;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.contact-icons a:hover {
+    color: #4facfe;
+    transform: scale(1.2);
+}
